@@ -1,0 +1,2 @@
+/home/faisal/Documents/Projects/child-activity1/build/.cxx/Debug/644s3t47/armeabi-v7a/CMakeFiles/edit_cache.dir
+/home/faisal/Documents/Projects/child-activity1/build/.cxx/Debug/644s3t47/armeabi-v7a/CMakeFiles/rebuild_cache.dir
